@@ -1,0 +1,19 @@
+# General
+.DS_Store
+*.log
+*.tmp
+*~
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*-backup.*
+*.bak
+
+# System files
+Thumbs.db
+desktop.ini
